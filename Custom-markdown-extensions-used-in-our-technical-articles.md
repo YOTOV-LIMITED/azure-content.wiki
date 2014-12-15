@@ -21,5 +21,7 @@ Use AZURE.IMPORTANT to provide information that is essential to the completion o
 
 Single paragraph note
 
-    > [AZURE.NOTE] To complete this tutorial, you must have an active Windows Azure account. If you don't have an 
-    account, you can create a free trial account in just a couple of minutes. 
+    > [AZURE.NOTE] To complete this tutorial, you must have an active 
+    Microsoft Azure account. If you don't have an 
+    account, you can create a free trial account in 
+    just a couple of minutes. 
