@@ -23,7 +23,7 @@ In general, use notes and tips sparingly throughout your articles. When you do u
 
 The samples all show an AZURE.NOTE. To use a TIP, WARNING, or IMPORTANT, replace "NOTE" in the markdown:
 
-    >[AZURE.TIP]
+    > [AZURE.TIP]
 
     > [AZURE.WARNING]
 
