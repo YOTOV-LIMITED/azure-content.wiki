@@ -1,0 +1,24 @@
+In our articles, you use standard markdown for most basic article formatting - paragraphs, links, lists, headings, etc. However, we use customer markdown extensions where we need richer formatting in the rendered pages on azure.microsoft.com. Here's the extensions we are currently using.
+
+#Notes and tips
+You can choose from 4 types of notes and tips:
+
+- AZURE.NOTE
+- AZURE.WARNING
+- AZURE.TIP
+- AZURE.IMPORTANT
+
+##Usage 
+Use AZURE.NOTE when you need to highlight neutral or positive information that emphasizes or supplements key points of the main text. A note supplies information that may apply only in special cases.
+
+Use AZURE.WARNING when you need to alert the user to a condition that might cause a problem in the future. For example, selecting a certain option or making a certain choice might permanently lock you into a particular scenario.
+
+Use AZURE.TIP when you want to help your users apply the techniques and procedures described in the text to their specific needs. A tip might also suggest alternative methods that may not be obvious. Tips, however, are not essential to the basic understanding of the text.
+
+Use AZURE.IMPORTANT to provide information that is essential to the completion of a task.
+
+##Sample code
+
+Single paragraph note
+    > [AZURE.NOTE] To complete this tutorial, you must have an active Windows Azure account. If you don't have an 
+    account, you can create a free trial account in just a couple of minutes. 
