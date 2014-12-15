@@ -9,13 +9,15 @@ You can choose from 4 types of notes and tips:
 - AZURE.IMPORTANT
 
 ##Usage 
-Use AZURE.NOTE when you need to highlight neutral or positive information that emphasizes or supplements key points of the main text. A note supplies information that may apply only in special cases.
+In general, use notes and tips sparingly throughout your articles. When you do use them, choose the appropriate type of note or tip:
 
-Use AZURE.WARNING when you need to alert the user to a condition that might cause a problem in the future. For example, selecting a certain option or making a certain choice might permanently lock you into a particular scenario.
+- Use AZURE.NOTE when you need to highlight neutral or positive information that emphasizes or supplements key points of the main text. A note supplies information that may apply only in special cases.
 
-Use AZURE.TIP when you want to help your users apply the techniques and procedures described in the text to their specific needs. A tip might also suggest alternative methods that may not be obvious. Tips, however, are not essential to the basic understanding of the text.
+- Use AZURE.WARNING when you need to alert the user to a condition that might cause a problem in the future. For example, selecting a certain option or making a certain choice might permanently lock you into a particular scenario.
 
-Use AZURE.IMPORTANT to provide information that is essential to the completion of a task.
+- Use AZURE.TIP when you want to help your users apply the techniques and procedures described in the text to their specific needs. A tip might also suggest alternative methods that may not be obvious. Tips, however, are not essential to the basic understanding of the text.
+
+- Use AZURE.IMPORTANT to provide information that is essential to the completion of a task.
 
 ##Sample code
 
