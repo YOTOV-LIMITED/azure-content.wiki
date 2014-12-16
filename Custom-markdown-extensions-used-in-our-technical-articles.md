@@ -1,4 +1,4 @@
-In our articles, you use standard markdown for most basic article formatting - paragraphs, links, lists, headings, etc. However, we use customer markdown extensions where we need richer formatting in the rendered pages on azure.microsoft.com. Here's the extensions we are currently using.
+In our articles, you use standard markdown for most basic article formatting - paragraphs, links, lists, headings, etc. However, we use custom markdown extensions where we need richer formatting in the rendered pages on azure.microsoft.com. Here's the extensions we are currently using.
 
 #Notes and tips
 You can choose from 4 types of notes and tips:
@@ -27,7 +27,7 @@ In general, use notes and tips sparingly throughout your articles. When you do u
 
   ![](https://github.com/Azure/azure-content/blob/master/wiki-media/custom-markdown-extensions-used-in-our-technical-articles/Notes-important.PNG)
 
-While notes do support code blocks, images, lists, and links, try to keep your notes and tips simple and straightforward. If you find yourself needing to create a very complex note with lots of formatting, that might be a sign you just need another section in the main text of the article.
+While notes do support code blocks, images, lists, and links, try to keep your notes and tips simple and straightforward. If you find yourself needing to create a very complex note with lots of formatting, that might be a sign you just need another section in the main text of the article. And, too many notes in an article can be distracting and hard to scan or read. Use notes and tips sparingly. 
 
 ##Sample markdown
 
