@@ -48,5 +48,3 @@ Multiparagraph:
     > [AZURE.NOTE] To complete this tutorial, you must have an active Microsoft Azure account. 
     > 
     > If you don't have an account, you can [create a free trial account](http://www.windowsazure.com/en-us/pricing/free-trial/) in just a couple of minutes.
-
-Test
