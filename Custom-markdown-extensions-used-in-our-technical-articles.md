@@ -13,12 +13,19 @@ In general, use notes and tips sparingly throughout your articles. When you do u
 
 - Use AZURE.NOTE when you need to highlight neutral or positive information that emphasizes or supplements key points of the main text. A note supplies information that may apply only in special cases.
 
+  ![](https://github.com/Azure/azure-content/blob/master/wiki-media/custom-markdown-extensions-used-in-our-technical-articles/Notes-note.PNG)
 
 - Use AZURE.WARNING when you need to alert the user to a condition that might cause a problem in the future. For example, selecting a certain option or making a certain choice might permanently lock you into a particular scenario.
 
+  ![](https://github.com/Azure/azure-content/blob/master/wiki-media/custom-markdown-extensions-used-in-our-technical-articles/Notes-warning.PNG)
+
 - Use AZURE.TIP when you want to help your users apply the techniques and procedures described in the text to their specific needs. A tip might also suggest alternative methods that may not be obvious. Tips, however, are not essential to the basic understanding of the text.
 
+  ![](https://github.com/Azure/azure-content/blob/master/wiki-media/custom-markdown-extensions-used-in-our-technical-articles/Notes-tip.PNG)
+
 - Use AZURE.IMPORTANT to provide information that is essential to the completion of a task.
+
+  ![](https://github.com/Azure/azure-content/blob/master/wiki-media/custom-markdown-extensions-used-in-our-technical-articles/Notes-important.PNG)
 
 While notes do support code blocks, images, lists, and links, try to keep your notes and tips simple and straightforward. If you find yourself needing to create a very complex note with lots of formatting, that might be a sign you just need another section in the main text of the article.
 
